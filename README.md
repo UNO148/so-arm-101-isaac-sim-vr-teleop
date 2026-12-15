@@ -6,7 +6,7 @@
 
 Control two SO-ARM-101 arms in Isaac Sim 6.0 with OpenXR controllers. Each hand drives the arm and gripper on the same side. The bundled scene includes both robots, a table, a cube and a basket. The app does not record video.
 
-![After Grip calibration, hand motion controls the arm through inverse kinematics, Trigger controls the gripper, and Isaac Sim sends the live view to the headset.](docs/control-flow-en.svg)
+[▶ Watch the VR teleoperation demo on YouTube](https://youtu.be/mjMNPIUl1Fk?si=9XIASJHtAOdGXbVX&t=3)
 
 ### Quick start
 
@@ -61,7 +61,7 @@ The default XR experience is `$ISAAC_SIM_ROOT/apps/isaacsim.exp.base.xr.vr.kit`.
 
 Isaac Sim 6.0에서 OpenXR 컨트롤러로 SO-ARM-101 두 대를 조작합니다. 왼손은 왼쪽 팔과 그리퍼를, 오른손은 오른쪽 팔과 그리퍼를 제어합니다. 기본 장면에는 두 로봇과 테이블, 큐브, 바구니가 포함됩니다. 영상은 녹화하지 않습니다.
 
-![Grip으로 보정한 뒤 손의 움직임은 역기구학을 거쳐 팔 관절을 제어하고 Trigger는 그리퍼를 제어합니다. 헤드셋으로 Isaac Sim의 동작을 확인합니다.](docs/control-flow-ko.svg)
+[▶ YouTube에서 VR 로봇 제어 시연 영상 보기](https://youtu.be/mjMNPIUl1Fk?si=9XIASJHtAOdGXbVX&t=3)
 
 ### 실행 방법
 
